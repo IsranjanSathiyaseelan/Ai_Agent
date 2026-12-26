@@ -1,6 +1,12 @@
 # Ai_Agent
 
+![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+
 Ai_Agent is a Python command-line coding agent powered by Groq. It can answer a prompt directly, or call local tools to inspect and modify files inside a sandboxed directory.
+
+[Features](#features) · [Structure](#project-structure) · [Setup](#setup) · [Usage](#running-the-agent) · [Tools](#available-tools) · [Notes](#notes)
+
+---
 
 ## Features
 
@@ -29,6 +35,8 @@ Ai_Agent is a Python command-line coding agent powered by Groq. It can answer a 
 - Python 3.9 or newer
 - A Groq API key
 - `uv` (recommended) or `pip`
+
+---
 
 ## Setup
 
@@ -73,9 +81,11 @@ pip install -e .
 
 Create a `.env` file in the project root:
 
-```
+```env
 GROQ_API_KEY=your_api_key_here
 ```
+
+---
 
 ## Running the Agent
 
@@ -103,6 +113,7 @@ python main.py --verbose "Read pkg/calculator.py"
 uv run python main.py --verbose "Read pkg/calculator.py"
 ```
 
+> [!NOTE]
 > **Windows note:** `uv run main.py ...` may fail in some environments. Use `uv run python main.py ...` instead.
 
 ## Available Tools
